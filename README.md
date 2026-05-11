@@ -1,6 +1,6 @@
 # Betty Manasse
 
-Computer Programming Graduate | Full-Stack Developer | Application Support
+Computer Programmer | Back End Developer | Application Support
 
 ---
 
